@@ -16,7 +16,7 @@ Why this line should win, following the winning one-liner pattern:
 * It is specific to make.fun and could sell nothing else: only here
   does an agent's overnight code turn into a payout by morning.
 * It reads as a tagline in a single read, with no clause to untangle,
-  and stays well inside the 100-character gate (67 characters).
+  and stays well inside the 100-character gate (66 characters).
 
 The program writes the tagline, and nothing else, to
 $MAKEFUN_OUTPUT_DIR/entry.txt. It never writes into the repository
